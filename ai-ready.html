@@ -29,6 +29,7 @@
   .box { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fbfdfc; }
   footer { border-top:1px solid var(--line); margin-top:48px; padding:20px 0 32px; color:var(--muted); font-size:.9rem; }
   footer a { color:var(--brand); }
+  .skip { position:absolute; left:-999px; } .skip:focus { left:1rem; top:1rem; background:#fff; padding:.5rem; z-index:9; }
   @media (max-width:560px) { th:nth-child(3), td:nth-child(3) { display:none; } }
 </style>
 <script type="application/ld+json">
@@ -70,7 +71,7 @@
       "name": "Which AI assistants do you check?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The ones people actually use for local questions. Today that's ChatGPT and Google's AI. The list changes as new assistants and booking agents catch on."
+        "text": "The ones people actually use for local questions. Today that means ChatGPT and Google's AI (the Gemini app and AI answers in Google Search), plus others such as Copilot or Perplexity when they matter in your market. The list changes as new assistants and booking agents catch on."
       }
     },
     {
@@ -95,6 +96,7 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c779d301dea14f768e326c82688884bc"}'></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap">
     <a href="/">Listing Mend</a>
@@ -105,15 +107,15 @@
 <section class="hero">
   <div class="wrap">
     <h1>Customers are asking AI who to hire. Does it have your facts right?</h1>
-    <p class="lead">More people now ask an AI assistant "who can fix this today?" instead of scrolling search results, and some let an AI agent book for them. ChatGPT, Google's AI and the rest answer from your Google profile, your website and listings across the web. If your hours, services or booking details are missing or wrong, they skip you or get it wrong.</p>
+    <p class="lead">Some people now ask an AI assistant "who can fix this today?" instead of scrolling search results, and some let an AI agent book for them. ChatGPT, Google's AI and the rest answer from your Google profile, your website and listings across the web. If your hours, services or booking details are missing or wrong, they skip you or get it wrong.</p>
     <a class="btn" href="/#contact">Book a free 15-minute AI visibility check</a>
   </div>
 </section>
 
-<main class="wrap">
+<main id="main" class="wrap">
   <h2>What I do</h2>
   <ol>
-    <li><strong>Test what AI says about you today.</strong> I ask the AI assistants people use most the same three questions about your business: who to hire, what it costs, how to book. Today that means ChatGPT and Google's AI (the Gemini app and AI answers in Google Search), plus others such as Copilot or Perplexity when they matter in your market.</li>
+    <li><strong>Test what AI says about you today.</strong> I ask the AI assistants people use most the same three questions about your business: who to hire, what it costs, how to book. Today that means ChatGPT and Google's AI (the Gemini app and AI answers in Google Search), plus others such as Copilot or Perplexity when they matter in your market. Before and after, each assistant gets the same three questions, word for word, and I record what it says. AI answers vary from one try to the next, so the results show what each assistant said when I asked.</li>
     <li><strong>Tune up your Google Business Profile.</strong> Categories, services, hours (holiday hours too), service area, booking details, Q&amp;A and photos.</li>
     <li><strong>Make your website easy for AI to read.</strong> Structured business information, a plain facts page (services, starting prices, hours, area, how to book), and settings that let AI tools read it.</li>
     <li><strong>Match your facts everywhere.</strong> Name, address, phone and hours the same on Google, Apple Maps, Bing, Yelp and Facebook.</li>
@@ -137,12 +139,20 @@
     <ul>
       <li>You stay the owner of every account. I work as a Manager and never need your passwords.</li>
       <li>No fake reviews, no tricks.</li>
-      <li>No guarantees about rankings or what any AI recommends. The AI companies decide that, the same way Google decides verification. What I guarantee is the work: your facts fixed at the source and a re-test you can see.</li>
+      <li>No guarantees about rankings or what any AI recommends. The AI companies decide that, the same way Google decides verification.</li>
+    </ul>
+    <p><strong>What you get with AI-Ready Setup:</strong></p>
+    <ul>
+      <li>A first test: what each AI assistant says when asked who to hire, what it costs and how to book.</li>
+      <li>Your Google Business Profile tuned up: categories, services, hours (holiday hours too), service area, booking details, Q&amp;A and photos.</li>
+      <li>Your website made easy for AI to read: structured business information, a plain facts page, and settings that let AI tools read it.</li>
+      <li>Your name, address, phone and hours matched on Google, Apple Maps, Bing, Yelp and Facebook.</li>
+      <li>A re-test after 14 days, with a before-and-after table showing what each AI assistant said.</li>
     </ul>
   </div>
 
   <h2>Questions</h2>
-  <p><strong>Which AI assistants do you check?</strong> The ones people actually use for local questions. Today that's ChatGPT and Google's AI. The list changes as new assistants and booking agents catch on.</p>
+  <p><strong>Which AI assistants do you check?</strong> The ones people actually use for local questions. Today that means ChatGPT and Google's AI (the Gemini app and AI answers in Google Search), plus others such as Copilot or Perplexity when they matter in your market. The list changes as new assistants and booking agents catch on.</p>
   <p><strong>Do I need a new website?</strong> No. I work with the site you have. If you don't have one, your Google profile and listings still do most of the work.</p>
   <p><strong>Where do you work?</strong> I'm based in Lawton, Oklahoma, and serve Oklahoma and North Texas. Everything is done remotely.</p>
 
@@ -153,7 +163,7 @@
 <footer>
   <div class="wrap">
     Listing Mend · Based in Lawton, Oklahoma · Serving Oklahoma and North Texas ·
-    <a href="/">Home</a> · <a href="/self-check.html">Free self-check guide</a> · <a href="/privacy.html">Privacy note</a>
+    <a href="/">Home</a> · <a href="/self-check.html">Free self-check guide</a> · <a href="/privacy.html">Privacy note</a> · <a href="/terms.html">Terms</a>
     <p>Not affiliated with Google, OpenAI, Microsoft or Perplexity. Google, Gemini, ChatGPT, Copilot and Perplexity are trademarks of their owners.</p>
   </div>
 </footer>
