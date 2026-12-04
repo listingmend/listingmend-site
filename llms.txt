@@ -14,15 +14,10 @@
 ## Services and prices (USD)
 - Starter Setup: $249 one-time. Create or claim the profile, guided verification, categories, service area, hours, services, description, photos, review link and QR code.
 - Listing Rescue: $449 one-time. Everything in Starter Setup, plus duplicate cleanup, suspension appeal help, and fixing business info on Apple, Bing and Yelp.
-- Suspension Appeal: $199 one-time, paid up front.
+- Suspension Appeal: $199 one-time, paid up front. Diagnose the suspension and prepare the appeal and evidence Google asks for.
 - Keep-It-Clean: $129/month, cancel anytime. Four posts a month, review-reply drafts the owner approves, a monthly check-up and suspension watch.
 - Pilot pricing for the first 5 clients: Starter $149, Rescue $349, Keep-It-Clean $79/month locked for 12 months. See https://listingmend.com/#pilot
-- Simple Site (optional, https://listingmend.com/#website): $399 one-time. One mobile-friendly page: up to about 300 words of copy, up to 10 of the client's photos, click-to-call, hours, services, and a map or service-area list; 2 revision rounds; delivered within 10 business days after we have everything. Not included: contact forms, e-commerce, booking, blogs, extra pages, logo design, SEO/ads/traffic work. Client owns and pays for their own domain; hosted in the client's own free Cloudflare account; no passwords asked. Starter Setup + Simple Site bundle: $599 one-time (separately $648). Both paid in full up front; pilot pricing does not apply to either. No ranking, traffic or call promises.
-- Site Care: $19/month, cancel anytime. Hosting checks plus up to 2 small edits a month (about 30 minutes); unused edits don't roll over; bigger work quoted. With or without Keep-It-Clean.
-- DIY Appeal Plan: $99. Written appeal plan the owner files; emailed within 3 business days. $99 credit toward a Suspension Appeal or Listing Rescue ordered within 14 days. No pilot price.
 - Appeal promise: if an appeal looks unlikely to work, we say so in writing before the client pays. Full refund if we don't file within the delivery time in the order.
-- Add-ons: Apple Business Connect + Bing Places setup $149; Review-request kit $99 (printing at cost); Directory cleanup, top 10-15 directories, $249; Photo refresh $99.
-- AI-Ready Local (https://listingmend.com/ai-ready.html): checks what AI assistants (ChatGPT, Google's AI and others) say about a local business, fixes the facts at the source, re-tests after 14 days. AI Visibility Check: free, 15 minutes. AI-Ready Setup: $349 one-time. AI-Ready add-on to Starter Setup or Listing Rescue: +$149. AI Watch: +$49/month with Keep-It-Clean, or $99/month on its own. No guarantee of what any AI recommends.
 
 ## Service area
 Oklahoma and North Texas, starting with Lawton and Comanche County.
