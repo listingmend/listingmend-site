@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(.dev.vars)",
+      "Edit(/scripts/check.mjs)",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/.claude/settings*.json)",
+      "Edit(/.github/**)",
+      "Bash(git push *--force*)",
+      "Bash(git push * -f*)",
+      "Bash(git * --hard*)",
+      "Bash(git clean *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh api *merge*)",
+      "Bash(gh api *pending_deployments*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.mjs"],
+            "timeout": 150
+          }
+        ]
+      }
+    ]
+  }
+}
